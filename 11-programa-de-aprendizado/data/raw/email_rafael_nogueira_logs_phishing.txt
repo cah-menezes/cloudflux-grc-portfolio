@@ -1,0 +1,36 @@
+================================================================================
+DE:      rafael.nogueira@cloudflux.com.br
+PARA:    carolina.menezes@cloudflux.com.br
+CC:      marina.tavares@cloudflux.com.br
+DATA:    13 de janeiro de 2027 — 15:42
+ASSUNTO: Re: [P11] Consolidação de dados — Comercial / Registros de phishing
+================================================================================
+
+Carolina,
+
+Verificamos aqui os logs da plataforma referentes à campanha CF-PHI-2026-01
+(disparo de 07/01). Os cinco nomes que você listou constam com entrega
+confirmada — sem bounce e sem retenção em quarentena. Seguem os registros:
+
+  ID 73 — Juliana Souza         → entregue / link clicado (09:34)
+  ID 74 — Wellington Cruz       → entregue / link clicado (10:48)
+  ID 79 — Vanessa Rocha         → entregue / link clicado (13:02) — 2 opens
+  ID 87 — Priscila Ramos        → entregue / link clicado (09:27) / reportou (09:30)
+  ID 94 — Samuel Lopes          → entregue / e-mail aberto / sem clique / sem reporte
+
+Ou seja: quatro clicaram, um só abriu. Samuel abriu o e-mail e não interagiu
+com o link — o campo de clique em branco na planilha que vocês receberam é
+falha de consolidação, não ausência de evento. O export da plataforma registrou
+o open dele normalmente; o campo clicou_phishing_jan ficou vazio porque o
+script de exportação não mapeou a condição "abriu sem clicar" para um valor
+explícito ("Não"). É um gap do template de exportação.
+
+Posso enviar o CSV bruto direto da plataforma se quiserem cruzar com o que
+o RH enviou. Já conversei com a Beatriz e ela confirmou que esses cinco são
+CLT do Comercial — estão dentro do escopo.
+
+Qualquer coisa é só chamar.
+
+Rafael Nogueira
+Infraestrutura e TI | CloudFlux
+================================================================================

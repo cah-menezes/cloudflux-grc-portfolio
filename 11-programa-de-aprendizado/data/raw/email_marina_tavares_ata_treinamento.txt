@@ -1,0 +1,43 @@
+================================================================================
+DE:      marina.tavares@cloudflux.com.br
+PARA:    carolina.menezes@cloudflux.com.br
+DATA:    12 de janeiro de 2027 — 10:17
+ASSUNTO: [P11] Ata do treinamento de dezembro — export Teams
+================================================================================
+
+Caro,
+
+Segue em anexo o export automático gerado pelo Teams ao encerrar a sessão do
+treinamento de 10/12. É o arquivo padrão da plataforma — lista de participantes
+com horários de entrada e saída, sem edição manual da minha parte.
+
+Algumas coisas que vale você saber antes de usar isso como base de presença:
+
+1. Entradas e saídas rápidas: alguns participantes aparecem com menos de
+   15 minutos de sessão. No registro do Teams eles constam como presentes,
+   mas você vai querer decidir se isso conta como presença para o programa.
+
+2. Dupla entrada: um participante (Pedro Souza, Engenharia) consta duas vezes
+   com IDs diferentes — entrou pelo browser, caiu e reconectou pelo app. O
+   Teams gera uma linha por conexão, não por pessoa. No total ele ficou a
+   sessão toda, mas vai aparecer como duplicata no arquivo.
+
+3. Visualizadores da gravação: ao final do arquivo há três linhas com
+   join_method = "Gravação". São pessoas que assistiram à gravação depois
+   (o Teams registra automaticamente). Elas não estavam ao vivo — deixo
+   para você definir se entram ou não na contagem de presença.
+
+O arquivo que a Beatriz enviou do RH não inclui o Jurídico, então não temos
+como cruzar presença deles aqui. Se precisar da lista deles separada, posso
+pedir direto para a Marina Albuquerque Teles.
+
+Para resultado de phishing, o Rafael tem os logs da plataforma — é melhor
+pegar direto com ele do que tentar cruzar aqui.
+
+Qualquer dúvida estou à disposição.
+
+Marina Tavares
+Segurança da Informação | CloudFlux
+================================================================================
+ANEXO: cloudflux_treinamento_dez2026_ata_export.csv
+================================================================================

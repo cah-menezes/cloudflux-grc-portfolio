@@ -1,0 +1,168 @@
+id,nome,departamento,presente_treinamento_dez,clicou_phishing_jan,reportou_phishing
+1,Lucas Ferreira,Engenharia,Sim,Não,Sim
+2,Rafael Almeida,Engenharia,Sim,Sim,Não
+3,Beatriz Costa,Engenharia,Sim,Não,Sim
+4,Pedro Souza,Engenharia,Sim,Sim,Não
+5,Ana Carvalho,Engenharia,Sim,Sim,Não
+6,Thiago Lima,Engenharia,Sim,Não,Não
+7,Mariana Rocha,Engenharia,Não,Não,Sim
+8,Gabriel Martins,Engenharia,Sim,Não,Não
+9,Larissa Pereira,Engenharia,Sim,Não,Não
+10,Felipe Gomes,Engenharia,Sim,Sim,Não
+11,Isabela Santos,Engenharia,Sim,Não,Não
+12,Diego Oliveira,Engenharia,Sim,Não,Não
+13,Camila Teixeira,Engenharia,Não,Não,Não
+14,Rodrigo Fernandes,Engenharia,Sim,Não,Não
+15,Letícia Barbosa,Engenharia,Sim,Sim,Não
+16,André Ribeiro,Engenharia,Sim,Sim,Sim
+17,Natalia Mendes,Engenharia,Sim,Não,Não
+18,Bruno Cavalcante,Engenharia,Não,Sim,Não
+19,Priya Sharma,Engenharia,Sim,Não,Não
+20,Henrique Azevedo,Engenharia,Sim,Não,Não
+21,Julia Pinto,Engenharia,Sim,Não,Não
+22,Marcos Vieira,Engenharia,Não,Não,Não
+23,Tatiane Correia,Engenharia,Sim,Sim,Sim
+24,Vitor Hugo Leal,Engenharia,Não,Não,Não
+25,Fernanda Castro,Engenharia,Sim,Não,Não
+26,Leonardo Dias,Engenharia,Sim,Não,Não
+27,Amanda Freitas,Engenharia,Sim,Não,Não
+28,Carlos Eduardo Nunes,Engenharia,Não,Não,Não
+29,Renata Moreira,Engenharia,Não,Não,Não
+30,Gustavo Faria,Engenharia,Sim,Não,Sim
+31,Patrícia Ramos,Engenharia,Não,Sim,Não
+32,Danilo Cardoso,Engenharia,Sim,Não,Sim
+33,Aline Monteiro,Engenharia,Não,Não,Não
+34,Jonas Batista,Engenharia,Não,Não,Sim
+35,Rebeca Lima,Engenharia,Sim,Não,Não
+36,Matheus Araújo,Engenharia,Sim,Não,Sim
+37,Simone Cunha,Engenharia,Não,Não,Não
+38,Eduardo Borges,Engenharia,Sim,Não,Não
+39,Vitória Pinheiro,Engenharia,Sim,Não,Não
+40,Fábio Leite,Engenharia,Sim,Não,Não
+41,Jéssica Melo,Engenharia,Não,Não,Não
+42,Paulo Henrique Duarte,Engenharia,Sim,Não,Sim
+43,Cláudia Nascimento,Engenharia,Não,Sim,Não
+44,Leandro Aguiar,Engenharia,Sim,Não,Não
+45,Sara Nogueira,Engenharia,Sim,Não,Não
+46,Tiago Matos,Engenharia,Não,Não,Sim
+47,Bruna Lopes,Engenharia,Sim,Não,Sim
+48,Caio Rezende,Engenharia,Não,Não,Não
+49,Monique Tavares,Engenharia,Sim,Não,Não
+50,Alexandre Coelho,Engenharia,Sim,Não,Não
+51,Raquel Guimarães,Engenharia,Sim,Não,Não
+52,Murilo Campos,Engenharia,Sim,Não,Sim
+53,Carolina Medeiros,Produto,Sim,Não,Não
+54,Vinícius Alves,Produto,Sim,Não,Sim
+55,Luísa Fonseca,Produto,Não,Não,Não
+56,João Pedro Esteves,Produto,Sim,Sim,Não
+57,Aline Carvalho,Produto,Não,Não,Sim
+58,Ricardo Prado,Produto,Sim,Não,Não
+59,Fernanda Neves,Produto,Sim,Não,Sim
+60,Cauã Brandão,Produto,Sim,Não,Não
+61,Marina Dias,Produto,Não,Não,Não
+62,Otávio Lins,Produto,Sim,Sim,Não
+63,Débora Macedo,Produto,Sim,Não,Não
+64,Sérgio Monteiro,Produto,Sim,Não,Não
+65,Luana Freire,Produto,Sim,Não,Não
+66,Paulo Saraiva,Produto,Sim,Não,Não
+67,Estela Queiroz,Produto,Não,Não,Não
+68,Igor Cavalcante,Produto,Sim,Não,Não
+69,Nathalia Bastos,Produto,Sim,Não,Sim
+70,Roberto Sales,Comercial,Não,Sim,Não
+71,Adriana Figueiredo,Vendas,Não,Não,Não
+72,Marcos Antônio Pires,Comercial,Sim,Não,Não
+73,Juliana Souza,Comercial,Sim,,Não
+74,Wellington Cruz,Comercial/Vendas,Não,,Não
+75,Sabrina Lima,Comercial/Vendas,Sim,Não,Não
+76,Fábio Correia,Comercial/Vendas,Não,Sim,Não
+77,Patrícia Menezes,Vendas,Não,Sim,Não
+78,Leandro Cardoso,Comercial/Vendas,Não,Não,Não
+79,Vanessa Rocha,Comercial/Vendas,Sim,,Não
+80,Davi Ferreira,Vendas,Sim,Não,Não
+81,Mônica Albuquerque,Comercial/Vendas,Não,Sim,Não
+82,Thiago Nunes,Vendas,Não,Sim,Não
+83,Renata Oliveira,Vendas,Não,Não,Não
+84,César Augusto Borges,Comercial/Vendas,Sim,Não,Não
+85,Larissa Teixeira,Comercial/Vendas,Sim,Não,Não
+86,Anderson Vieira,Comercial,Sim,Sim,Não
+87,Priscila Ramos,Comercial,Não,,Sim
+88,Rogério Martins,Comercial/Vendas,Não,Sim,Não
+89,Tatiana Coelho,Comercial/Vendas,Sim,Não,Não
+90,Breno Carvalho,Comercial,Sim,Não,Não
+91,Élida Santos,Comercial/Vendas,Sim,Sim,Não
+92,Cléber Pereira,Vendas,Sim,Sim,Não
+93,Daniele Faria,Comercial/Vendas,Sim,Não,Não
+94,Samuel Lopes,Comercial/Vendas,Não,,Não
+95,Cristiane Moura,Vendas,Sim,Não,Não
+96,Juliana Matos Prado,Customer Success,Não,Não,Não
+97,Camila Andrade,Customer Success,Não,Sim,Não
+98,Diego Ribeiro,Customer Success,Sim,Sim,Não
+99,Luciana Gomes,Customer Success,Sim,Sim,Não
+100,Felipe Nascimento,Customer Success,Sim,Sim,Não
+101,Amanda Costa,Customer Success,Sim,Não,Não
+102,Rodrigo Freitas,Customer Success,Não,Não,Não
+103,Bianca Araújo,Customer Success,Sim,Não,Não
+104,Gustavo Pinto,Customer Success,Não,Não,Não
+105,Isabela Cunha,Customer Success,Sim,Sim,Não
+106,Leonardo Barbosa,Customer Success,Não,Não,Não
+107,Raíssa Mendes,Customer Success,Sim,Não,Não
+108,Matheus Silva,Customer Success,Sim,Sim,Não
+109,Érica Monteiro,Customer Success,Não,Não,Não
+110,Alexsandro Lima,Customer Success,Sim,Não,Não
+111,Naiara Batista,Customer Success,Sim,Sim,Não
+112,Pedro Alves,Customer Success,Não,Sim,Não
+113,Shirlei Borges,Customer Success,Sim,Sim,Não
+114,Flávia Duarte,Customer Success,Sim,Sim,Não
+115,Caio Leal,Customer Success,Não,Sim,Não
+116,Juliana M. Prado,Customer Success,Sim,Não,Não
+117,Tâmara Rezende,Customer Success,Sim,Não,Sim
+118,Thiago Martins,Financeiro,,Sim,Não
+119,Elisângela Rocha,Financeiro,Não,Sim,Não
+120,Wanderley Pereira,Financeiro,,Não,Não
+121,Cíntia Fonseca,Financeiro,Não,Não,Não
+122,Marcos Vinícius Souza,Financeiro,,Não,Não
+123,Deise Oliveira,Financeiro,,Sim,Não
+124,Reinaldo Cardoso,Financeiro,Sim,Sim,Não
+125,Fabíola Lima,Financeiro,,Sim,Não
+126,Cristóvão Neves,Financeiro,,Não,Não
+127,Silmara Prado,Financeiro,,Sim,Não
+128,Jeferson Gomes,Financeiro,Não,Sim,Não
+129,Helenice Araújo,Financeiro,Não,Não,Não
+130,Nilton Ferreira,Financeiro,,Não,Não
+131,Beatriz Andrade,RH,Não,Não,Não
+132,Karoline Souza,RH,Sim,Não,Não
+133,Márcio Pinheiro,RH,Sim,Sim,Não
+134,Edileuza Costa,RH,Sim,Não,Não
+135,Jonatan Freitas,RH,Sim,Sim,Não
+136,Samara Cavalcante,RH,Sim,Sim,Não
+137,Rivaldo Mendes,RH,Sim,Sim,Não
+138,Conceição Almeida,RH,Sim,Sim,Não
+139,Tarcísio Lopes,RH,Sim,Não,Não
+140,Rafael Nogueira,Infraestrutura/TI,Sim,Não,Não
+141,Cássio Moreira,Infraestrutura/TI,Sim,Não,Não
+142,Éder Pinto,Infraestrutura/TI,Sim,Sim,Sim
+143,Gleice Santos,Infraestrutura/TI,Sim,Não,Não
+144,Horácio Figueiredo,Infraestrutura/TI,Sim,Não,Não
+145,Ilana Carvalho,Infraestrutura/TI,Sim,Não,Sim
+146,Jair Monteiro,Infraestrutura/TI,Sim,Sim,Sim
+147,Kelvin Araújo,Infraestrutura/TI,Sim,Não,Sim
+148,Lorena Duarte,Infraestrutura/TI,Sim,Não,Não
+149,Murilo Esteves,Infraestrutura/TI,Sim,Não,Não
+150,Nadine Ribeiro,Infraestrutura/TI,Sim,Não,Sim
+151,Marina Tavares,Segurança da Informação,Sim,Não,Sim
+152,Carlos Braga,Segurança da Informação,Sim,Não,Sim
+153,Alessandra Mota,Segurança da Informação,Sim,Não,Sim
+154,Renata Campos,Marketing,Sim,Sim,Sim
+155,Bruno Albuquerque,Marketing,Sim,Não,Não
+156,Talita Rodrigues,Marketing,Não,Não,Não
+157,Vinícius Moura,Marketing,Sim,Não,Não
+158,Stephanie Carvalho,Marketing,Não,Sim,Não
+159,Cleber Fonseca,Marketing,Não,Não,Não
+160,Nayara Lima,Marketing,Sim,Não,Não
+161,Rodrigo Esteves,Marketing,Não,Não,Não
+162,Paloma Cunha,Marketing,Sim,Não,Não
+163,Anderson Pires,Marketing,Não,Sim,Não
+164,Fernanda Leal,Marketing,Sim,Sim,Não
+165,Gianluca Borges,Marketing,Sim,Não,Não
+166,Hanna Freitas,Marketing,Sim,Não,Não
+167,Ígor Menezes,Marketing,Não,Sim,Não
