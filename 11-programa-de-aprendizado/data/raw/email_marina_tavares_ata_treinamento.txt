@@ -8,7 +8,7 @@ ASSUNTO: [P11] Ata do treinamento de dezembro — export Teams
 Caro,
 
 Segue em anexo o export automático gerado pelo Teams ao encerrar a sessão do
-treinamento de 10/12. É o arquivo padrão da plataforma — lista de participantes
+treinamento de 03/12. É o arquivo padrão da plataforma — lista de participantes
 com horários de entrada e saída, sem edição manual da minha parte.
 
 Algumas coisas que vale você saber antes de usar isso como base de presença:
